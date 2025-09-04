@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psikotest Ganjil Genap</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Psikotest Ganjil Genap</h1>
+            <div id="timer">Waktu: 01:00</div>
+            <div id="slide-info">Slide 1 dari 20</div>
+        </header>
+
+        <div id="test-container">
+            <div id="instructions" class="slide active">
+                <div style="text-align: center; margin-bottom: 20px; padding: 15px; background: rgba(255, 255, 255, 0.1); border-radius: 10px; backdrop-filter: blur(10px);">
+                    <p style="margin: 0; font-size: 1.1rem; font-weight: 600;">
+                        📱 Follow Instagram: <strong style="color: #fff;">@muhammadzaki123445</strong>
+                    </p>
+                </div>
+                
+                <h2>Instruksi</h2>
+                <p>Anda akan diberikan 20 slide, masing-masing berisi 100 soal penjumlahan.</p>
+                <p>Jawablah apakah hasil penjumlahan tersebut ganjil atau genap:</p>
+                <ul>
+                    <li>Klik <strong>1</strong> jika hasil GANJIL</li>
+                    <li>Klik <strong>0</strong> jika hasil GENAP</li>
+                </ul>
+                <p>Setiap slide memiliki waktu 1 menit. Kerjakan secepat dan seakurat mungkin!</p>
+                <button id="start-test">Mulai Tes</button>
+            </div>
+
+            <div id="question-slide" class="slide">
+                <div id="slide-controls">
+                    <button id="finish-test-btn" class="finish-btn">Selesai & Lihat Hasil</button>
+                </div>
+                <div id="questions-grid"></div>
+            </div>
+
+            <div id="results" class="slide">
+                <h2>Hasil Tes</h2>
+                <div id="score-summary">
+                    <h3>Skor Keseluruhan</h3>
+                    <p id="total-score">Total Benar: <span id="correct-answers">0</span> dari 2000</p>
+                    <p id="accuracy">Akurasi: <span id="accuracy-percentage">0%</span></p>
+                </div>
+
+                <div id="stability-analysis">
+                    <h3>Analisis Stabilitas Pengerjaan</h3>
+                    <canvas id="stability-chart" width="600" height="300"></canvas>
+                    <div id="stability-description"></div>
+                </div>
+
+                <div id="slide-results">
+                    <h3>Detail Per Slide</h3>
+                    <div id="slide-results-list"></div>
+                </div>
+
+                <div id="social-info">
+                    <p style="margin-top: 20px; font-size: 1.1rem; color: #6c757d;">
+                        📱 Follow Instagram: <strong style="color: #4facfe;">@muhammadzaki123445</strong>
+                    </p>
+                </div>
+                
+                <button id="restart-test">Ulangi Tes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
